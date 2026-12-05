@@ -1,0 +1,6 @@
+{
+  "N_8bit": 256,
+  "n_for_50pct_exact": 20,
+  "n_for_50pct_sqrt_approx": 18.8384,
+  "p_at_2pow64_msgs_128bit": 0.3934693402873666
+}

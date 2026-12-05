@@ -1,0 +1,120 @@
+{
+  "trials_per_point": 60,
+  "lengths": [
+    20,
+    40,
+    80,
+    160,
+    320,
+    640
+  ],
+  "recovery": {
+    "keylen2": {
+      "20": {
+        "plaintext_recovered": 0.7958333333333333,
+        "key_exactly_recovered": 0.5166666666666667
+      },
+      "40": {
+        "plaintext_recovered": 0.94375,
+        "key_exactly_recovered": 0.7333333333333333
+      },
+      "80": {
+        "plaintext_recovered": 0.9916666666666667,
+        "key_exactly_recovered": 0.9666666666666667
+      },
+      "160": {
+        "plaintext_recovered": 0.9916666666666667,
+        "key_exactly_recovered": 0.9833333333333333
+      },
+      "320": {
+        "plaintext_recovered": 1.0,
+        "key_exactly_recovered": 0.9833333333333333
+      },
+      "640": {
+        "plaintext_recovered": 1.0,
+        "key_exactly_recovered": 1.0
+      }
+    },
+    "keylen4": {
+      "20": {
+        "plaintext_recovered": 0.5483333333333333,
+        "key_exactly_recovered": 0.15
+      },
+      "40": {
+        "plaintext_recovered": 0.8875,
+        "key_exactly_recovered": 0.7333333333333333
+      },
+      "80": {
+        "plaintext_recovered": 0.9791666666666666,
+        "key_exactly_recovered": 0.95
+      },
+      "160": {
+        "plaintext_recovered": 1.0,
+        "key_exactly_recovered": 1.0
+      },
+      "320": {
+        "plaintext_recovered": 1.0,
+        "key_exactly_recovered": 1.0
+      },
+      "640": {
+        "plaintext_recovered": 0.9958333333333333,
+        "key_exactly_recovered": 0.9833333333333333
+      }
+    },
+    "keylen6": {
+      "20": {
+        "plaintext_recovered": 0.5025,
+        "key_exactly_recovered": 0.08333333333333333
+      },
+      "40": {
+        "plaintext_recovered": 0.7854166666666667,
+        "key_exactly_recovered": 0.48333333333333334
+      },
+      "80": {
+        "plaintext_recovered": 0.98875,
+        "key_exactly_recovered": 0.9666666666666667
+      },
+      "160": {
+        "plaintext_recovered": 0.9971875,
+        "key_exactly_recovered": 0.9833333333333333
+      },
+      "320": {
+        "plaintext_recovered": 1.0,
+        "key_exactly_recovered": 1.0
+      },
+      "640": {
+        "plaintext_recovered": 1.0,
+        "key_exactly_recovered": 1.0
+      }
+    }
+  },
+  "mode_a_blind_attack_recovery_mean": 0.010208333333333335,
+  "ic_v1": [
+    0.023205203442879498,
+    0.03886167711598746,
+    0.023488895756987063,
+    0.07403694968553459,
+    0.022244094488188978,
+    0.03951026202164784,
+    0.02125233257308729,
+    0.07207278481012658,
+    0.022553039757532537,
+    0.03705357142857143,
+    0.022514891524127,
+    0.07505373775973251
+  ],
+  "ic_mode_a": [
+    0.00400645001240387,
+    0.004157143330352115,
+    0.004042891973926457,
+    0.004052886851372002,
+    0.00436644903730195,
+    0.004122938530734633,
+    0.004408244292637357,
+    0.004176690724405239,
+    0.0038772821381517033,
+    0.004104883974197872,
+    0.0035068290882244372,
+    0.004184311353095382
+  ]
+}

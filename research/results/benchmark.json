@@ -1,0 +1,50 @@
+{
+  "machine": {
+    "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "cpus": 1
+  },
+  "rows": [
+    {
+      "bytes": 1000,
+      "aesgcm_s": 5.609999789157882e-07,
+      "dna_encode_s": 2.0465000034164404e-05,
+      "modeA_encrypt_s_testKDF": 0.00022669899999527843,
+      "modeA_decrypt_s_testKDF": 0.0003923609999674227,
+      "strand_bases": 4224,
+      "expansion_vs_plaintext": 4.224
+    },
+    {
+      "bytes": 10000,
+      "aesgcm_s": 1.2400000173329317e-06,
+      "dna_encode_s": 0.00018900599997095924,
+      "modeA_encrypt_s_testKDF": 0.00040612300000475443,
+      "modeA_decrypt_s_testKDF": 0.0018859159999919939,
+      "strand_bases": 40224,
+      "expansion_vs_plaintext": 4.0224
+    },
+    {
+      "bytes": 100000,
+      "aesgcm_s": 7.940999978472973e-06,
+      "dna_encode_s": 0.0018803230000230542,
+      "modeA_encrypt_s_testKDF": 0.002328524999995807,
+      "modeA_decrypt_s_testKDF": 0.017404922999958217,
+      "strand_bases": 400224,
+      "expansion_vs_plaintext": 4.00224
+    },
+    {
+      "bytes": 1000000,
+      "aesgcm_s": 8.807599999727245e-05,
+      "dna_encode_s": 0.021115710000003673,
+      "modeA_encrypt_s_testKDF": 0.022191673000008905,
+      "modeA_decrypt_s_testKDF": 0.18225080899998147,
+      "strand_bases": 4000224,
+      "expansion_vs_plaintext": 4.000224
+    }
+  ],
+  "kdf_seconds": {
+    "profile_0x1": 0.11406125199999906,
+    "profile_0x2": 0.19080110999999533,
+    "profile_0xf0": 0.00018886999998812826
+  }
+}

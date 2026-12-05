@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bioshield"
+version = "0.1.0"
+description = "A reproducible cryptanalytic study of a DNA-inspired cipher design (research prototype, not a security product)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Mustafa Elmekkawi" }]
+dependencies = ["cryptography>=42", "numpy>=1.26", "matplotlib>=3.8", "pandas>=2.0", "pillow>=10"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

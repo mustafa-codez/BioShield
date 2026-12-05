@@ -1,0 +1,122 @@
+{
+  "v1-base-shift": {
+    "mean": 0.03915,
+    "ci": [
+      0.038883783618993584,
+      0.03941621638100641
+    ],
+    "std": 0.013581789278294669,
+    "min_dep": 0.0,
+    "full_dep": false,
+    "deterministic_diff_fraction": 1.0,
+    "trials": 10000
+  },
+  "byte-subst-only": {
+    "mean": 0.12593125,
+    "ci": [
+      0.12507167244250358,
+      0.1267908275574964
+    ],
+    "std": 0.04385380497673492,
+    "min_dep": 0.0,
+    "full_dep": false,
+    "deterministic_diff_fraction": 0.0,
+    "trials": 10000
+  },
+  "spn-1": {
+    "mean": 0.5059125,
+    "ci": [
+      0.5034922052776202,
+      0.5083327947223798
+    ],
+    "std": 0.12347825023561843,
+    "min_dep": 0.4,
+    "full_dep": true,
+    "deterministic_diff_fraction": 0.0,
+    "trials": 10000
+  },
+  "spn-2": {
+    "mean": 0.501265625,
+    "ci": [
+      0.4995334018420199,
+      0.5029978481579802
+    ],
+    "std": 0.08837431350290295,
+    "min_dep": 0.42,
+    "full_dep": true,
+    "deterministic_diff_fraction": 0.0,
+    "trials": 10000
+  },
+  "spn-3": {
+    "mean": 0.5005375,
+    "ci": [
+      0.4988102392041846,
+      0.5022647607958153
+    ],
+    "std": 0.08812114441920282,
+    "min_dep": 0.43666666666666665,
+    "full_dep": true,
+    "deterministic_diff_fraction": 0.0,
+    "trials": 10000
+  },
+  "spn-4": {
+    "mean": 0.500496875,
+    "ci": [
+      0.49875693787707204,
+      0.5022368121229278
+    ],
+    "std": 0.08876786346411844,
+    "min_dep": 0.44,
+    "full_dep": true,
+    "deterministic_diff_fraction": 0.0,
+    "trials": 10000
+  },
+  "shift+MDS-1": {
+    "mean": 0.214703125,
+    "ci": [
+      0.21300164217437287,
+      0.21640460782562712
+    ],
+    "std": 0.08680600762035064,
+    "min_dep": 0.0,
+    "full_dep": false,
+    "deterministic_diff_fraction": 1.0,
+    "trials": 10000
+  },
+  "shift+MDS-2": {
+    "mean": 0.244453125,
+    "ci": [
+      0.24209522466953218,
+      0.2468110253304678
+    ],
+    "std": 0.12029502206651935,
+    "min_dep": 0.0,
+    "full_dep": false,
+    "deterministic_diff_fraction": 1.0,
+    "trials": 10000
+  },
+  "shift+MDS-3": {
+    "mean": 0.470028125,
+    "ci": [
+      0.4678411395554252,
+      0.4722151104445748
+    ],
+    "std": 0.11157531084534059,
+    "min_dep": 0.0,
+    "full_dep": false,
+    "deterministic_diff_fraction": 1.0,
+    "trials": 10000
+  },
+  "shift+MDS-4": {
+    "mean": 0.404915625,
+    "ci": [
+      0.402039620733089,
+      0.407791629266911
+    ],
+    "std": 0.14672757464808506,
+    "min_dep": 0.0,
+    "full_dep": false,
+    "deterministic_diff_fraction": 1.0,
+    "trials": 10000
+  }
+}

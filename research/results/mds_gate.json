@@ -1,0 +1,14 @@
+{
+  "aes_mixcolumns_is_mds": true,
+  "square_submatrices_checked": {
+    "1": 16,
+    "2": 36,
+    "3": 16,
+    "4": 1
+  },
+  "total_minors": 69,
+  "branch_number_lowweight_crosscheck": 5,
+  "sample_min_active_bytes": 5,
+  "negative_control_is_mds": false,
+  "negative_control_branch_number_crosscheck": 3
+}

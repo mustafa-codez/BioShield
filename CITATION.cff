@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "BioShield: A Reproducible Cryptanalytic Study of a DNA-Inspired Cipher Design"
+type: software
+authors:
+  - family-names: Elmekkawi
+    given-names: Mustafa
+version: 0.1.0
+repository-code: "https://github.com/mustafa-codez/BioShield"
+keywords: [cryptography, cryptanalysis, DNA encoding, STRIDE, AES-GCM, MDS, avalanche effect]
+license: MIT
+abstract: >-
+  A graduation-project research repository: a reproducible investigation of a DNA-inspired substitution-permutation
+  construction, with a conventional AES-256-GCM baseline, a role-based KDF, a STRIDE threat register and measured
+  component gates. Not a security product.
